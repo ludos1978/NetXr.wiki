@@ -9,3 +9,6 @@ To create a grabbable Object you will need to setup the following callbacks.
 - On Attach Start Event -> define itself as object -> NetworkInteractableObject.DoAttachToController
 - On Attach Stop Event -> define itself as object -> NetworkInteractableObject.DoDetachFromController
 - Maybe set "Customize Drag" -> "Grab only first InteractableObject"
+
+### Your own Object
+You should inherit your script from the "Network Interactable Object" if you want a networked object. Add your own functions and have them called by callback. You can find examples in the NetXr-Examples folder.
