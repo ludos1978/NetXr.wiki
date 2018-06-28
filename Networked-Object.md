@@ -6,6 +6,6 @@ There should be no use for "Default Inspector (Debugging)" except for debugging.
 
 ### Default Grabbable Object
 To create a grabbable Object you will need to setup the following callbacks.
-On Attach Start Event -> define itself as object -> NetworkInteractableObject.DoAttachToController
-On Attach Stop Event -> define itself as object -> NetworkInteractableObject.DoDetachFromController
-Maybe set "Customize Drag" -> "Grab only first InteractableObject"
+- On Attach Start Event -> define itself as object -> NetworkInteractableObject.DoAttachToController
+- On Attach Stop Event -> define itself as object -> NetworkInteractableObject.DoDetachFromController
+- Maybe set "Customize Drag" -> "Grab only first InteractableObject"
