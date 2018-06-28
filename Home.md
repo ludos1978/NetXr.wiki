@@ -7,4 +7,4 @@
 
 [Input Device](Input Device)
 
-[Input-Device](Input Device)
+[Input-Device](Input-Device)
