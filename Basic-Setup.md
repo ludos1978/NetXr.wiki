@@ -18,3 +18,7 @@ Optionally the Network Manager (also badly named) can be added with the Network 
 ### Main Camera
 There should be a Main Camera added to the Scene with the MainCamera Tag on it. This Camera will be destroyed and replaced with the camera in the Prefabs under NetXr/Prefabs/CameraRigs/... at start.
 
+### Basic Networked Object
+A simple networked object that reacts to the NetXr Interaction System must have the "Network Interactable Object" script at the root. It also requires a NetworkIdentity.
+
+If you want to create an object over the network, remember to add it to the "Network Manager Module Manager" under "Registered Spawnable Prefabs".
