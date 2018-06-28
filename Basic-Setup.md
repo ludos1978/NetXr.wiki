@@ -7,25 +7,25 @@ For a Vive or Oculus VR device you should activate "VR-Enabled" as well as "Vive
 More details can be defined in the NetXr/Scripts/InputDevices/... (Mouse, Gaze, Vive/VR-Controller, Camera/Gaze)
 
 `inputDevice = new InputDevice() {
-  controller = controller,`
-  `uiRaySource = uiRaySource,`
-  `physicsRaySource = physicsRaySource,`
-  `sphereCastPoint = sphereCastPoint,`
-  `grabAttachementPoint = grabAttachementPoint,`
+  controller = controller,
+  uiRaySource = uiRaySource,
+  physicsRaySource = physicsRaySource,
+  sphereCastPoint = sphereCastPoint,
+  grabAttachementPoint = grabAttachementPoint,
 
-  `uiActivationMethod = ActivationMethod.ExternalInput,`
-  `deviceType = InputDeviceType.Mouse,`
-  `inputController = this,`
-  `physicsCastType = physicsCastTypeDefault,`
+  uiActivationMethod = ActivationMethod.ExternalInput,
+  deviceType = InputDeviceType.Mouse,
+  inputController = this,
+  physicsCastType = physicsCastTypeDefault,
 
-  `showUiRaySetting = showUiRaySettingDefault,`
-  `showPhysicsRaySetting = showPhysicsRaySettingDefault,`
-  `uiCastActive = uiCastActiveDefault,`
-  `physicsCastActive = physicsCastActiveDefault,`
-  `uiPointerOffsetMode = PointerOffsetMode.screenCenter,`
+  showUiRaySetting = showUiRaySettingDefault,
+  showPhysicsRaySetting = showPhysicsRaySettingDefault,
+  uiCastActive = uiCastActiveDefault,
+  physicsCastActive = physicsCastActiveDefault,
+  uiPointerOffsetMode = PointerOffsetMode.screenCenter,
 
-  `physicRayColors = InputDeviceManager.Instance.defaultPhysicsRayGradient,`
-  `physicsRayMaterial = InputDeviceManager.Instance.defaultPhysicsRayMaterial,`
-  `uiRayColors = InputDeviceManager.Instance.defaultUiRayGradient,`
-  `uiRayMaterial = InputDeviceManager.Instance.defaultUiRayMaterial`
-`};`
+  physicRayColors = InputDeviceManager.Instance.defaultPhysicsRayGradient,
+  physicsRayMaterial = InputDeviceManager.Instance.defaultPhysicsRayMaterial,
+  uiRayColors = InputDeviceManager.Instance.defaultUiRayGradient,
+  uiRayMaterial = InputDeviceManager.Instance.defaultUiRayMaterial
+};`
