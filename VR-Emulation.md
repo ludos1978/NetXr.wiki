@@ -1,0 +1,1 @@
+The system allows emulation of a Virtual Reality device as well as input controls using Mouse, Keyboard and Screen. If uses the same events as he controllers, by default the 
