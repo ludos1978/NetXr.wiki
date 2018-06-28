@@ -10,4 +10,11 @@ Also required is the InputModule.cs and InputDeviceManager.cs.
 
 In the "Input Device Manager" you can setup the ray colors, materials and ray reticles. You can also add callbacks which fires when a new local input devices is created.
 
+### Network Manager
+NetXr uses a overloaded version of the "Unity Network Manager" called the "Network Manager Module Manager" (stupid name). It has some additional callbacks for events of the Networking System.
+
+Optionally the Network Manager (also badly named) can be added with the Network Manager Hud Script to have some Interface to create a Host or connect to a Server.
+
+### Main Camera
+There should be a Main Camera added to the Scene with the MainCamera Tag on it. This Camera will be destroyed and replaced with the camera in the Prefabs under NetXr/Prefabs/CameraRigs/... at start.
 
